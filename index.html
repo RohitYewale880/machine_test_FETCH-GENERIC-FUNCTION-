@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe CRUD(fetch)</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+
+    <style>
+        .spinner {
+            position: fixed;
+            height: 100vh;
+            width: 100%;
+            top: 0;
+            right: 0;
+            align-content: center;
+            text-align: center;
+            background-color: rgba(255, 255, 255, .6);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container mt-4">
+        <h2 class="text-center mb-4">Recipe CRUD App</h2>
+        <form id="recipeForm">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label for="name">Name</label>
+                    <input type="text" class="form-control" id="name">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="cuisine">Cuisine</label>
+                    <input type="text" class="form-control" id="cuisine">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="difficulty">Difficulty</label>
+                    <select class="form-control" id="difficulty">
+                        <option>Easy</option>
+                        <option>Medium</option>
+                        <option>Hard</option>
+                    </select>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label for="calories">Calories</label>
+                    <input type="number" class="form-control" id="calories">
+                </div>
+
+                <div class="col-md-12 mb-3">
+                    <label for="image">Image URL</label>
+                    <input type="text" class="form-control" id="image">
+                </div>
+
+                <div class="col-md-12 mb-3">
+                    <label for="ingredients">Ingredients (comma separated)</label>
+                    <input type="text" class="form-control" id="ingredients">
+                </div>
+
+                <div class="col-md-12 mb-3">
+                    <label for="instructions">Instructions</label>
+                    <textarea class="form-control" id="instructions"></textarea>
+                </div>
+
+                <div class="text-center">
+                    <button id="btnsubmit" class="btn btn-primary" type="submit">Save Recipe</button>
+                    <button id="btnupdate" type="button" class="btn btn-primary d-none" type="submit">Update
+                        Recipe</button>
+                </div>
+            </div>
+        </form>
+        <div class="row" id="recipeContainer">
+            <!-- <div class="col-md-4 mt-4">
+                <div class="card">
+                    <div class="card-header">
+                        <img src="https://cdn.dummyjson.com/recipe-images/1.webp" class="card-img-top">
+                    </div>
+                    <div class="card-body">
+                        <h5>Classic Margherita Pizza</h5>
+                        <p><b>Cuisine:</b> Italian</p>
+                        <p><b>Difficulty:</b> Easy</p>
+                        <p><b>Calories:</b> 300</p>
+
+                        <div class="card-footer d-flex justify-content-between">
+                            <button class="btn btn-warning btn-sm" onclick="editRecipe()">
+                            Edit
+                        </button>
+                        <button class="btn btn-danger btn-sm" onclick="deleteRecipe()">
+                            Delete
+                        </button>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </div>
+
+    <div id="spinner" class="spinner d-none">
+        <div class="spinner-border" role="status">
+            <span class="sr-only"></span>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/JS/app.js"></script>
+</body>
+
+</html>
